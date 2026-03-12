@@ -103,6 +103,62 @@ A Passive Foreign Investment Company (PFIC) is a foreign corporation where:
 
 ---
 
+## Scenario Analysis: $200K Total Income, $40K Canadian
+
+Based on approximately $200,000 total income with ~$40,000 earned while in Canada.
+
+### Scenario A: Dual-Status Filing (No Election)
+
+- US-source income taxed: ~$160,000
+- No standard deduction (dual-status restriction)
+- Taxable income: ~$160,000
+- Approximate US federal tax: **~$30,800**
+- Canadian income (~$40K) taxed only by Canada, not reported to US for nonresident portion
+
+### Scenario B: Full-Year US Resident Election
+
+- Worldwide income reported: $200,000
+- Standard deduction: $15,750
+- Taxable income: ~$184,250
+- Approximate US federal tax before credits: **~$37,100**
+- Foreign Tax Credit on Canadian taxes paid (~$3,500–$6,000 depending on province)
+- Net US federal tax after FTC: **~$31,100–$33,600**
+
+### Comparison
+
+| Factor | Dual-Status | Full-Year Resident |
+|---|---|---|
+| Taxable income | ~$160,000 | ~$184,250 |
+| Gross US tax | ~$30,800 | ~$37,100 |
+| Standard deduction | None | $15,750 |
+| FTC offset | None needed | ~$3,500–$6,000 |
+| **Net US tax** | **~$30,800** | **~$31,100–$33,600** |
+
+### Analysis
+
+At this income level as a single filer, the full-year resident election is **roughly
+break-even to slightly worse (~$0–$3,000 more in tax)**:
+
+- Standard deduction saves ~$3,800 (24% bracket × $15,750)
+- But adding $40K Canadian income generates ~$7,200–$9,600 additional US tax (22-24% marginal)
+- FTC only offsets Canadian tax actually paid (~$3,500–$6,000), not the full US tax on that income
+- Additional FBAR/FATCA/PFIC compliance burden tips scales further against the election
+
+### When It Would Help at This Income Level
+
+- Married filing jointly with US-resident spouse (wider brackets + $31,500 standard deduction)
+- Significant itemized deductions exceeding the standard deduction
+- High provincial tax rate (Ontario, Quebec) generating larger FTC
+- Very short Canadian residency period (less worldwide income exposure)
+
+### Conclusion
+
+**As a single filer at $200K with $40K Canadian income, the full-year resident election
+does not provide meaningful tax savings and may slightly increase the tax burden after
+accounting for compliance costs.**
+
+---
+
 ## Practical Recommendations
 
 1. **Avoid holding Canadian mutual funds/ETFs in TFSAs** if you are a US person — PFIC reporting is extremely burdensome
